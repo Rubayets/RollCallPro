@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="colorPrimary">#13ff02</color>
+<color name="colorAccent">#0E5DE4</color>
+    <color name="colorPrimaryDark">#00E676</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="present">#1AFB22</color>
+    <color name="absent">#F32F21</color>
+    <color name="normal">#ffffff</color>
+</resources>
